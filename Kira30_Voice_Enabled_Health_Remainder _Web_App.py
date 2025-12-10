@@ -4,8 +4,8 @@ import edge_tts
 import asyncio
 import uuid
 
-SUPABASE_URL = "https://pjpkkuikhgpvmunypawv.supabase.co"
-SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBqcGtrdWlraGdwdm11bnlwYXd2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDczOTIyMjQsImV4cCI6MjA2Mjk2ODIyNH0.x-Hb-RvCXNXC_GaP817lHQYFwSLmOogN9b30kplfp5Q"
+SUPABASE_URL = "url here"
+SUPABASE_KEY = "keyhere"
 supabase = create_client(SUPABASE_URL, SUPABASE_KEY)
 
 if "authenticated" not in st.session_state:
