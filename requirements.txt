@@ -1,0 +1,4 @@
+streamlit>=1.40,<2
+supabase>=2.10,<3
+edge-tts>=7.0,<8
+tzdata>=2025.1
