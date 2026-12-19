@@ -1,4 +1,8 @@
-# Kira — Voice-enabled routine organizer
+# Kira Routine — Voice-Enabled Routine Organizer
+
+**Portfolio scope:** Local prototype; Supabase integration and scheduling verification required; this is not a clinical or notification service.
+
+[Project directory](https://hasnainchavhan.github.io/#projects) · [Deployment and verification map](https://github.com/HasnainChavhan/HasnainChavhan.github.io/blob/main/docs/DEPLOYMENT_STATUS.md)
 
 A Streamlit prototype for saving ordinary routines and playing multilingual speech on demand. **This is not a medical device, automatic medication reminder, notification service, or emergency tool.** Saving a schedule does not cause an alarm. Avoid medical or other sensitive information when demonstrating it.
 
